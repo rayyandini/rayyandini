@@ -13,7 +13,7 @@ I run **Zeth**, my company, where I design and build websites end to end, from t
 | [**Whooplo**](https://github.com/rayyandini/whooplo) | My own store, and the first in Jordan selling WHOOP and Fitbit straps. Brand, product photos, storefront, cart and checkout (CliQ / cash on delivery). | [whooplo.com](https://www.whooplo.com) |
 | **Arts Plans** | Website for an interior design studio in Amman: full-screen room slider, drag-to-compare before/after, projects by room. | [art-plan.netlify.app](https://art-plan.netlify.app) |
 
-My portfolio is in [**zeth**](https://github.com/rayyandini/zeth).
+🌐 **Portfolio:** [rayyandini.github.io/zeth](https://rayyandini.github.io/zeth/) (code in [zeth](https://github.com/rayyandini/zeth))
 
 ---
 
